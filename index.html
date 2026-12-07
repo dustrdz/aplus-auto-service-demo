@@ -1,81 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>A Plus Auto Service | San Antonio</title>
-  <style>
-    :root { --green: #2E7D32; --dark: #111; --light: #f8f9fa; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: system-ui, -apple-system, sans-serif; color: var(--dark); line-height: 1.6; }
-    header { background: #fff; border-bottom: 4px solid var(--green); padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; }
-    .logo img { height: 60px; width: auto; }
-    nav a { margin-left: 1.5rem; text-decoration: none; color: var(--dark); font-weight: 600; }
-    .hero { background: linear-gradient(135deg, #111 0%, #1a3c1a 100%); color: #fff; padding: 5rem 2rem; text-align: center; }
-    .hero h1 { font-size: 3rem; margin-bottom: 0.5rem; }
-    .hero p { font-size: 1.25rem; opacity: 0.9; max-width: 700px; margin: 0 auto 2rem; }
-    .btn { display: inline-block; background: var(--green); color: #fff; padding: 0.9rem 2rem; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: 1.1rem; }
-    .btn:hover { background: #1b5e20; }
-    section { padding: 4rem 2rem; max-width: 1100px; margin: 0 auto; }
-    h2 { text-align: center; font-size: 2.2rem; margin-bottom: 2rem; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
-    .card { background: var(--light); padding: 1.5rem; border-radius: 12px; border-top: 4px solid var(--green); }
-    .contact-box { background: #111; color: #fff; padding: 3rem 2rem; text-align: center; }
-    .contact-box a { color: #4caf50; }
-    footer { background: #111; color: #aaa; text-align: center; padding: 1.5rem; font-size: 0.9rem; }
-    @media (max-width: 600px) { .hero h1 { font-size: 2.2rem; } nav { margin-top: 1rem; } }
-  </style>
+  <meta name="description" content="A Plus Auto Service on NW Loop 410 in San Antonio. Brakes, diagnostics, electrical, oil changes, and general repair. AAA authorized. U-Haul dealer. Call 210-923-3333.">
+  <meta property="og:title" content="A Plus Auto Service | San Antonio">
+  <meta property="og:description" content="Quality auto service on NW Loop 410. Brakes, diagnostics, electrical, oil changes, and the jobs that do not fit a menu.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aplus-auto-service-demo.vercel.app/">
+  <meta property="og:image" content="https://aplus-auto-service-demo.vercel.app/images/shop-night.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRepair",
+    "name": "A Plus Auto Service",
+    "image": "https://aplus-auto-service-demo.vercel.app/images/shop-night.jpg",
+    "telephone": "+1-210-923-3333",
+    "url": "https://aplus-auto-service-demo.vercel.app/",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "5519 NW Loop 410",
+      "addressLocality": "San Antonio",
+      "addressRegion": "TX",
+      "postalCode": "78238",
+      "addressCountry": "US"
+    },
+    "openingHoursSpecification": [
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "08:00", "closes": "18:00"},
+      {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "14:00"}
+    ]
+  }
+  </script>
 </head>
 <body>
-  <header>
-    <div class="logo">
-      <img src="https://s.yimg.com/bj/b938/b93871576cd30ff151bd36f297cfce38.jpg" alt="A Plus Auto Service Logo">
-    </div>
-    <nav>
-      <a href="#services">Services</a>
-      <a href="#hours">Hours</a>
-      <a href="#contact">Contact</a>
-      <a href="#book" class="btn" style="padding:0.5rem 1rem; font-size:0.95rem;">Book Appointment</a>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="images/logo.jpg" alt="A Plus Auto Service. A really smart shop." width="828" height="382"></a>
+    <nav aria-label="Primary">
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav-call" href="tel:2109233333">210-923-3333</a>
     </nav>
   </header>
-  <section class="hero">
-    <h1>Quality Auto Service. Fine Tuned.</h1>
-    <p>Full-service auto repair in San Antonio. Brakes, diagnostics, electrical, oil changes, and more. AAA Authorized. U-Haul Dealer.</p>
-    <a href="#book" class="btn">Schedule Service</a>
-  </section>
-  <section id="gallery">
-    <h2>Our Shop</h2>
-    <div class="grid">
-      <div class="card"><p style="text-align:center; padding:2rem;">Shop photos ready to drop into Supabase Storage on the new aplus-auto-service project.</p></div>
+  <main id="main">
+    <section class="hero">
+      <img src="images/shop-night.jpg" alt="A Plus Auto Service at dusk. The building lists A/C, diagnostics, oil changes, brakes, and shocks.">
+      <div class="hero-copy">
+        <p class="eyebrow">A really smart shop · San Antonio</p>
+        <h1>Quality auto service. Fine tuned.</h1>
+        <p class="lede">Full-service repair on NW Loop 410. Brakes, diagnostics, electrical, oil changes, and the jobs that do not fit a menu.</p>
+        <div class="hero-actions">
+          <a class="btn" href="tel:2109233333">Call 210-923-3333</a>
+          <a class="btn btn-ghost" href="services.html">See the work</a>
+        </div>
+      </div>
+    </section>
+    <ul class="facts">
+      <li>AAA Authorized</li>
+      <li>U-Haul Authorized Dealer</li>
+      <li>Monday–Friday 8–6</li>
+      <li>Saturday 9–2</li>
+    </ul>
+    <section class="split">
+      <img class="road" src="images/road-sign.jpg" alt="Road sign for A Plus Auto Service, phone 210-923-3333, U-Haul Authorized Dealer, Any and All We Fix It, Now Hiring.">
+      <div class="copy">
+        <p class="eyebrow">On the loop</p>
+        <h2>Any and all. We fix it.</h2>
+        <p>That is the line on the sign out front, under the phone number and the U-Haul dealer panel. The shop takes the ordinary maintenance and the jobs that show up without a neat name.</p>
+        <p>The same sign says the shop is hiring. If that is you, the <a href="about.html#hiring">crew and the job note</a> are on the about page.</p>
+        <div class="actions">
+          <a class="btn" href="tel:2109233333">Call the shop</a>
+        </div>
+      </div>
+    </section>
+    <section class="moments">
+      <h2>What the bays actually look like.</h2>
+      <p>Open a photo to read that service.</p>
+      <div class="moment-grid">
+        <a href="services.html#brakes">
+          <img src="images/brakes.jpg" alt="Brake rotor, caliper, and strut on a vehicle in the shop.">
+          <span><strong>Brakes and shocks</strong> Pads, rotors, struts. A brake inspection comes with the service.</span>
+        </a>
+        <a href="services.html#diagnostics">
+          <img src="images/diagnostics.jpg" alt="A technician inspecting an SUV engine bay with a flashlight.">
+          <span><strong>Diagnostics</strong> Lights and electrical problems, traced in the bay.</span>
+        </a>
+        <a href="services.html#maintenance">
+          <img src="images/truck-lift.jpg" alt="A pickup truck raised on a lift inside the A Plus shop.">
+          <span><strong>On the lift</strong> Maintenance you can see from the lot.</span>
+        </a>
+      </div>
+    </section>
+    <section class="split reverse">
+      <img src="images/front-desk.jpg" alt="An A Plus employee smiling at the front counter.">
+      <div class="copy">
+        <p class="eyebrow">The counter</p>
+        <h2>You talk to a person here.</h2>
+        <p>Call or walk in. Someone at the counter takes the car, the mileage, and what it is doing. Online booking is not turned on yet, so the phone is how a car gets on the schedule.</p>
+        <p>Monday–Friday 8:00 AM – 6:00 PM. Saturday 9:00 AM – 2:00 PM. Sunday closed. Those hours are lettered on the front door.</p>
+        <div class="actions">
+          <a class="btn" href="contact.html">Hours and the map</a>
+          <a class="btn btn-ink" href="about.html">Meet the crew</a>
+        </div>
+      </div>
+    </section>
+    <section class="split">
+      <img class="day" src="images/shop-day.jpg" alt="A Plus Auto Service storefront on NW Loop 410 with the bays open.">
+      <div class="copy">
+        <p class="eyebrow">Find the bays</p>
+        <h2>5519 NW Loop 410.</h2>
+        <p>San Antonio, TX 78238. The bays face the lot. AAA authorized. U-Haul trucks stage out front.</p>
+        <div class="actions">
+          <a class="btn" href="https://maps.google.com/?q=5519+NW+Loop+410+San+Antonio+TX+78238">Open in Maps</a>
+        </div>
+      </div>
+    </section>
+    <section class="callout">
+      <p>Tell them the year, the make, and what the car is doing.</p>
+      <a class="btn" href="tel:2109233333">210-923-3333</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <strong>A Plus Auto Service</strong>
+      <p>5519 NW Loop 410<br>San Antonio, TX 78238</p>
     </div>
-  </section>
-  <section id="services">
-    <h2>What We Do</h2>
-    <div class="grid">
-      <div class="card"><h3>Brakes & Shocks</h3><p>Free brake inspection with service. Pads, rotors, shocks, and more.</p></div>
-      <div class="card"><h3>Diagnostics & Electrical</h3><p>Check engine lights, electrical issues, and full vehicle diagnostics.</p></div>
-      <div class="card"><h3>Oil Changes & Maintenance</h3><p>Routine maintenance to keep you on the road longer.</p></div>
-      <div class="card"><h3>Any & All — We Fix It</h3><p>AC, tires, general repairs. Now hiring.</p></div>
+    <div>
+      <a href="tel:2109233333">210-923-3333</a>
+      <p>Mon–Fri 8:00 AM – 6:00 PM<br>Saturday 9:00 AM – 2:00 PM<br>Sunday closed</p>
     </div>
-  </section>
-  <section id="hours">
-    <h2>Hours & Location</h2>
-    <div class="grid">
-      <div class="card"><h3>Hours</h3><p><strong>Monday – Friday:</strong> 8:00 AM – 6:00 PM<br><strong>Saturday:</strong> 9:00 AM – 2:00 PM<br><strong>Sunday:</strong> Closed</p></div>
-      <div class="card"><h3>Location</h3><p>5519 NW Loop 410<br>San Antonio, TX 78238</p><p style="margin-top:1rem;"><strong>Phone:</strong> <a href="tel:2109233333">210-923-3333</a></p></div>
+    <div>
+      <a href="services.html">Services</a>
+      <a href="about.html">About</a>
+      <a href="about.html#hiring">Now hiring</a>
+      <a href="contact.html">Contact</a>
     </div>
-  </section>
-  <section id="book" style="text-align:center; background:#f8f9fa; padding:4rem 2rem;">
-    <h2>Book Your Appointment</h2>
-    <p style="margin-bottom:1.5rem;">Online booking + text reminders powered by Cal.com + Twilio (demo placeholder).</p>
-    <a href="https://cal.com" class="btn" target="_blank">Book Now</a>
-  </section>
-  <div class="contact-box" id="contact">
-    <h2 style="color:#fff; margin-bottom:1rem;">Get in Touch</h2>
-    <p>Call us: <a href="tel:2109233333">210-923-3333</a></p>
-    <p style="margin-top:0.5rem;">5519 NW Loop 410, San Antonio, TX 78238</p>
-    <p style="margin-top:1.5rem;">AAA Authorized • U-Haul Authorized Dealer</p>
-  </div>
-  <footer>© 2026 A Plus Auto Service. Demo site by Dusty's Magic.</footer>
+    <p class="legal">© 2026 A Plus Auto Service. Site by Dusty's Magic.</p>
+  </footer>
 </body>
 </html>
